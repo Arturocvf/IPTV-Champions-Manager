@@ -1,36 +1,39 @@
-from config import CHAMPIONS_CHANNELS, OUTPUT_FILE
-from modules.parser import Channel
+from config import OUTPUT_FILE, CHAMPIONS_CHANNELS
 
 
-def filtrar_champions(channels: list[Channel]) -> list[Channel]:
-    """Devuelve únicamente los canales relacionados con la Champions."""
+def filtrar_champions(canales):
 
     resultado = []
 
-    for channel in channels:
+    for canal in canales:
 
-        texto = (
-            channel.name + " " +
-            channel.group + " " +
-            channel.tvg_name
-        ).lower()
+        nombre = canal.name.lower()
 
-        if any(nombre.lower() in texto for nombre in CHAMPIONS_CHANNELS):
-            resultado.append(channel)
+        for patron in CHAMPIONS_CHANNELS:
 
-    return resultado
+            if patron.lower() in nombre:
+                resultado.append(canal)
+                break
+
+    return sorted(resultado, key=lambda c: c.name.lower())
 
 
-def guardar_m3u(channels: list[Channel]):
+def guardar_m3u(canales):
 
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as archivo:
+    with open(
+        OUTPUT_FILE,
+        "w",
+        encoding="utf-8"
+    ) as f:
 
-        archivo.write("#EXTM3U\n")
+        f.write("#EXTM3U\n")
 
-        for canal in channels:
+        for canal in canales:
 
-            archivo.write(
-                f'#EXTINF:-1 group-title="{canal.group}",{canal.name}\n'
+            f.write(
+                f'#EXTINF:-1 tvg-id="{canal.tvg_id}" '
+                f'tvg-name="{canal.tvg_name}" '
+                f'group-title="{canal.group}",{canal.name}\n'
             )
 
-            archivo.write(canal.url + "\n")
+            f.write(canal.url + "\n")

@@ -1,23 +1,47 @@
+# ===========================
 # Python
+# ===========================
 __pycache__/
 *.py[cod]
+*.pyo
 
-# Virtual environments
+# ===========================
+# Entornos virtuales
+# ===========================
 .venv/
 venv/
+env/
 
-# VS Code
+# ===========================
+# IDE
+# ===========================
 .vscode/
-
-# PyCharm
 .idea/
 
+# ===========================
 # Windows
+# ===========================
 Thumbs.db
 Desktop.ini
 
-# Generated files
-data/Champions.m3u
+# ===========================
+# PyInstaller
+# ===========================
+build/
+dist/
 
+# Si no quieres versionar el .spec:
+# *.spec
+
+# ===========================
+# Datos generados
+# ===========================
+data/Champions.m3u
+data/epg.xml
+data/epg.xml.gz
+data/favourites.json
+
+# ===========================
 # Logs
+# ===========================
 *.log

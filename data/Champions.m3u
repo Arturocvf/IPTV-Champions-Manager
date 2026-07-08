@@ -1,109 +1,113 @@
 #EXTM3U
-#EXTINF:-1 group-title="Sports",ACI Sport TV (1080p)
+#EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-name="" group-title="Sports",ACI Sport TV (1080p)
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 1 (1080p)
-https://nl1.nghk.ai/ArenaSport1BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 1 (720p)
-https://nl1.nghk.ai/AS1HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 1 (1080p)
-https://nl1.nghk.ai/ArenaSport1HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 1
+#EXTINF:-1 tvg-id="ArenaSport1.si@SD" tvg-name="" group-title="Sports",Arena Sport 1
 https://lb.dstvmultimedia.com/AS1SLOHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 1
+#EXTINF:-1 tvg-id="ArenaSport1.sk@SD" tvg-name="" group-title="Sports",Arena Sport 1
 http://88.212.15.19/live/test_arenasport/playlist.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 1 Premium (720p)
+#EXTINF:-1 tvg-id="ArenaSport1.ba@SD" tvg-name="" group-title="Sports",Arena Sport 1 (1080p)
+https://nl1.nghk.ai/ArenaSport1BH/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport1.rs@SD" tvg-name="" group-title="Sports",Arena Sport 1 (1080p)
+https://nl1.nghk.ai/ArenaSport1HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport1.hr@SD" tvg-name="" group-title="Sports",Arena Sport 1 (720p)
+https://nl1.nghk.ai/AS1HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport1Premium.rs@SD" tvg-name="" group-title="Sports",Arena Sport 1 Premium (720p)
 https://nl1.nghk.ai/ArenaPremium1HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 2 (1080p)
-https://nl1.nghk.ai/ArenaSport2BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 2 (720p)
-https://nl1.nghk.ai/AS2HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 2 (1080p)
-https://nl1.nghk.ai/ArenaSport2HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 2
-https://lb.dstvmultimedia.com/AS2SLOHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 2
-http://88.212.15.19/live/test_arenasport_dva/playlist.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 2 Premium (1080p)
-https://nl1.nghk.ai/ArenaPremium2HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 3 (720p)
-https://nl1.nghk.ai/ArenaSport3BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 3 (1080p)
-https://nl1.nghk.ai/AS3HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 3 (720p)
-https://nl1.nghk.ai/ArenaSport3HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 3 (1080p)
-http://143.244.62.109:80/as3slo/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 3 Premium (1080p)
-https://nl1.nghk.ai/ArenaPremium3HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 4 (1080p)
-https://nl1.nghk.ai/ArenaSport4BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 4 (1080p)
-https://nl1.nghk.ai/AS4HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 4 (1080p)
-https://nl1.nghk.ai/ArenaSport4HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 4 Premium (1080p)
-https://nl1.nghk.ai/SK1SRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 5 (720p)
-https://nl1.nghk.ai/AS5HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 5 (1080p)
-https://nl1.nghk.ai/ArenaSport5HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 5 BH (1080p)
-https://nl1.nghk.ai/ArenaSport5BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 5 Premium
-https://nl1.nghk.ai/SK2SRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 6 (720p)
-https://nl1.nghk.ai/AS6HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 6 (1080p)
-https://nl1.nghk.ai/ArenaSport6HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 7 (720p)
-https://nl1.nghk.ai/AS7HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 7 (720p)
-https://nl1.nghk.ai/ArenaSport7HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 8 (1080p)
-https://nl1.nghk.ai/AS8HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 8 (720p)
-https://nl1.nghk.ai/ArenaSport8HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 9 (1080p)
-https://nl1.nghk.ai/AS9HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 9 (720p)
-https://nl1.nghk.ai/ArenaSport9HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 10 (720p)
+#EXTINF:-1 tvg-id="ArenaSport10.hr@SD" tvg-name="" group-title="Sports",Arena Sport 10 (720p)
 https://nl1.nghk.ai/AS10HRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport 10 (720p)
+#EXTINF:-1 tvg-id="ArenaSport10.rs@SD" tvg-name="" group-title="Sports",Arena Sport 10 (720p)
 https://nl1.nghk.ai/ArenaSport10HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport Adrenalin (1080p)
+#EXTINF:-1 tvg-id="ArenaSport2.si@SD" tvg-name="" group-title="Sports",Arena Sport 2
+https://lb.dstvmultimedia.com/AS2SLOHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport2.sk@SD" tvg-name="" group-title="Sports",Arena Sport 2
+http://88.212.15.19/live/test_arenasport_dva/playlist.m3u8
+#EXTINF:-1 tvg-id="ArenaSport2.ba@SD" tvg-name="" group-title="Sports",Arena Sport 2 (1080p)
+https://nl1.nghk.ai/ArenaSport2BH/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport2.rs@SD" tvg-name="" group-title="Sports",Arena Sport 2 (1080p)
+https://nl1.nghk.ai/ArenaSport2HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport2.hr@SD" tvg-name="" group-title="Sports",Arena Sport 2 (720p)
+https://nl1.nghk.ai/AS2HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport2Premium.rs@SD" tvg-name="" group-title="Sports",Arena Sport 2 Premium (1080p)
+https://nl1.nghk.ai/ArenaPremium2HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport3.hr@SD" tvg-name="" group-title="Sports",Arena Sport 3 (1080p)
+https://nl1.nghk.ai/AS3HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport3.si@SD" tvg-name="" group-title="Sports",Arena Sport 3 (1080p)
+http://143.244.62.109:80/as3slo/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport3.ba@SD" tvg-name="" group-title="Sports",Arena Sport 3 (720p)
+https://nl1.nghk.ai/ArenaSport3BH/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport3.rs@SD" tvg-name="" group-title="Sports",Arena Sport 3 (720p)
+https://nl1.nghk.ai/ArenaSport3HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport3Premium.rs@SD" tvg-name="" group-title="Sports",Arena Sport 3 Premium (1080p)
+https://nl1.nghk.ai/ArenaPremium3HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport4.ba@SD" tvg-name="" group-title="Sports",Arena Sport 4 (1080p)
+https://nl1.nghk.ai/ArenaSport4BH/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport4.hr@SD" tvg-name="" group-title="Sports",Arena Sport 4 (1080p)
+https://nl1.nghk.ai/AS4HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport4.rs@SD" tvg-name="" group-title="Sports",Arena Sport 4 (1080p)
+https://nl1.nghk.ai/ArenaSport4HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport4Premium.rs@SD" tvg-name="" group-title="Sports",Arena Sport 4 Premium (1080p)
+https://nl1.nghk.ai/SK1SRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport5.rs@SD" tvg-name="" group-title="Sports",Arena Sport 5 (1080p)
+https://nl1.nghk.ai/ArenaSport5HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport5.hr@SD" tvg-name="" group-title="Sports",Arena Sport 5 (720p)
+https://nl1.nghk.ai/AS5HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport5BH.ba@HD" tvg-name="" group-title="Sports",Arena Sport 5 BH (1080p)
+https://nl1.nghk.ai/ArenaSport5BH/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport5Premium.rs@SD" tvg-name="" group-title="Sports",Arena Sport 5 Premium
+https://nl1.nghk.ai/SK2SRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport6.rs@SD" tvg-name="" group-title="Sports",Arena Sport 6 (1080p)
+https://nl1.nghk.ai/ArenaSport6HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport6.hr@SD" tvg-name="" group-title="Sports",Arena Sport 6 (720p)
+https://nl1.nghk.ai/AS6HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport7.hr@SD" tvg-name="" group-title="Sports",Arena Sport 7 (720p)
+https://nl1.nghk.ai/AS7HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport7.rs@SD" tvg-name="" group-title="Sports",Arena Sport 7 (720p)
+https://nl1.nghk.ai/ArenaSport7HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport8.hr@SD" tvg-name="" group-title="Sports",Arena Sport 8 (1080p)
+https://nl1.nghk.ai/AS8HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport8.rs@SD" tvg-name="" group-title="Sports",Arena Sport 8 (720p)
+https://nl1.nghk.ai/ArenaSport8HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport9.hr@SD" tvg-name="" group-title="Sports",Arena Sport 9 (1080p)
+https://nl1.nghk.ai/AS9HRHD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSport9.rs@SD" tvg-name="" group-title="Sports",Arena Sport 9 (720p)
+https://nl1.nghk.ai/ArenaSport9HD/index.m3u8
+#EXTINF:-1 tvg-id="ArenaSportAdrenalin.rs@SD" tvg-name="" group-title="Sports",Arena Sport Adrenalin (1080p)
 https://nl1.nghk.ai/SK3SRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport Premium 1 BH (1080p)
+#EXTINF:-1 tvg-id="ArenaSportPremium1BH.ba@HD" tvg-name="" group-title="Sports",Arena Sport Premium 1 BH (1080p)
 https://nl1.nghk.ai/ArenaPremium1BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport Premium 2 BH (720p)
+#EXTINF:-1 tvg-id="ArenaSportPremium2BH.ba@HD" tvg-name="" group-title="Sports",Arena Sport Premium 2 BH (720p)
 https://nl1.nghk.ai/ArenaPremium2BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport Premium 3 BH (720p)
+#EXTINF:-1 tvg-id="ArenaSportPremium3BH.ba@HD" tvg-name="" group-title="Sports",Arena Sport Premium 3 BH (720p)
 https://nl1.nghk.ai/ArenaPremium3BH/index.m3u8
-#EXTINF:-1 group-title="Sports",Arena Sport Tenis (720p)
+#EXTINF:-1 tvg-id="ArenaSportTenis.rs@SD" tvg-name="" group-title="Sports",Arena Sport Tenis (720p)
 https://nl1.nghk.ai/SK4SRHD/index.m3u8
-#EXTINF:-1 group-title="Sports",AS3 Sport TV (1080p)
+#EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-name="" group-title="Sports",AS3 Sport TV (1080p)
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-#EXTINF:-1 group-title="Sports",beIN Sports USA (720p)
+#EXTINF:-1 tvg-id="beINSportsHaber.tr@SD" tvg-name="" group-title="Sports",beIN Sports Haber (720p)
+https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" tvg-name="" group-title="Sports",beIN Sports USA (720p)
 http://23.237.104.106:8080/USA_BEIN/index.m3u8
-#EXTINF:-1 group-title="Sports",beIN SPORTS XTRA (1080p)
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-name="" group-title="Sports",beIN SPORTS XTRA (1080p)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Sports",beIN Sports XTRA en Espanol (1080p)
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="" group-title="Sports",beIN Sports XTRA en Espanol (1080p)
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#EXTINF:-1 group-title="Sports",Canal+ Foot
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-name="" group-title="Sports",Canal+ Foot
 https://test.946985.filegear-sg.me/proxy/ef3174f16d4557d2
-#EXTINF:-1 group-title="Sports",Canal+ Sport (1080p)
+#EXTINF:-1 tvg-id="CanalPlusSport.fr@SD" tvg-name="" group-title="Sports",Canal+ Sport (1080p)
 http://151.80.18.177:86/Canal+_sport_HD/index.m3u8
-#EXTINF:-1 group-title="Sports",Digi Sport 1 HD
+#EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-name="" group-title="Sports",Digi Sport 1 HD
 http://91.201.172.14:35005
-#EXTINF:-1 group-title="Sports",Digi Sport 2 HD
+#EXTINF:-1 tvg-id="DigiSport2.ro@HD" tvg-name="" group-title="Sports",Digi Sport 2 HD
 http://91.201.172.14:35006
-#EXTINF:-1 group-title="Sports",Digi Sport 3 HD
+#EXTINF:-1 tvg-id="DigiSport3.ro@HD" tvg-name="" group-title="Sports",Digi Sport 3 HD
 http://82.78.243.219:45739/play/a01m/index.m3u8
-#EXTINF:-1 group-title="Sports",Digi Sport 4
+#EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-name="" group-title="Sports",Digi Sport 4
 http://82.78.243.219:45739/play/a00v/index.m3u8
-#EXTINF:-1 group-title="Sports",Ziggo Sport
+#EXTINF:-1 tvg-id="SportTV.by@SD" tvg-name="" group-title="Sports",Sport TV (1080p)
+http://178.124.179.122:8080/SportTV/mpegts
+#EXTINF:-1 tvg-id="ZiggoSport.nl@HD" tvg-name="" group-title="Sports",Ziggo Sport
 http://86.87.15.10:8004/play/a02d/index.m3u8
-#EXTINF:-1 group-title="Sports",Ziggo Sport 2
+#EXTINF:-1 tvg-id="ZiggoSport2.nl@HD" tvg-name="" group-title="Sports",Ziggo Sport 2
 http://86.87.15.10:8004/play/a02b/index.m3u8
-#EXTINF:-1 group-title="Sports",Ziggo Sport 3
+#EXTINF:-1 tvg-id="ZiggoSport3.nl@HD" tvg-name="" group-title="Sports",Ziggo Sport 3
 http://86.87.15.10:8003/play/a02k/index.m3u8

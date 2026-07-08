@@ -8,54 +8,51 @@ class Channel:
     group: str = ""
     tvg_id: str = ""
     tvg_name: str = ""
+    logo: str = ""
+
+
+def extraer(cadena, atributo):
+
+    buscar = atributo + '="'
+
+    if buscar not in cadena:
+        return ""
+
+    return cadena.split(buscar)[1].split('"')[0]
 
 
 def parse_m3u(lines):
 
-    channels = []
+    canales = []
 
     info = None
 
-    for line in lines:
+    for linea in lines:
 
-        line = line.strip()
+        linea = linea.strip()
 
-        if not line:
+        if not linea:
             continue
 
-        if line.startswith("#EXTINF"):
+        if linea.startswith("#EXTINF"):
+            info = linea
+            continue
 
-            info = line
+        if info and not linea.startswith("#"):
 
-        elif info and not line.startswith("#"):
+            nombre = info.split(",")[-1].strip()
 
-            name = info.split(",")[-1].strip()
-
-            group = ""
-
-            tvg_id = ""
-
-            tvg_name = ""
-
-            if 'group-title="' in info:
-                group = info.split('group-title="')[1].split('"')[0]
-
-            if 'tvg-id="' in info:
-                tvg_id = info.split('tvg-id="')[1].split('"')[0]
-
-            if 'tvg-name="' in info:
-                tvg_name = info.split('tvg-name="')[1].split('"')[0]
-
-            channels.append(
+            canales.append(
                 Channel(
-                    name=name,
-                    url=line,
-                    group=group,
-                    tvg_id=tvg_id,
-                    tvg_name=tvg_name
+                    name=nombre,
+                    url=linea,
+                    group=extraer(info, "group-title"),
+                    tvg_id=extraer(info, "tvg-id"),
+                    tvg_name=extraer(info, "tvg-name"),
+                    logo=extraer(info, "tvg-logo")
                 )
             )
 
             info = None
 
-    return channels
+    return canales
